@@ -1,0 +1,1 @@
+docker exec -it pos_express_server node -e "const R = require('./services/reset.service'); console.log(JSON.stringify(R.inicializarSistema(), null, 2));"
